@@ -52,6 +52,19 @@ const nanda = {
 </tr>
 </table>
 
+## 🤝 Open source contributions
+
+Merged upstream:
+
+- **[treeverse/dvc](https://github.com/treeverse/dvc/pull/11129)** — pass shtab the preamble for the selected shell in `dvc completion`
+- **[scikit-hep/uproot](https://github.com/scikit-hep/uproot/pull/1793)** — index GPU-decompressed RNTuple clusters from the first cluster read
+- **[scikit-hep/uproot](https://github.com/scikit-hep/uproot/pull/1788)** — don't read an extra RNTuple cluster at a cluster-boundary `entry_stop`
+- **[aws-powertools/powertools-lambda-python](https://github.com/aws-powertools/powertools-lambda-python/pull/8625)** — stop `CachePersistenceLayer` emitting the Redis deprecation warning
+- **[aws-powertools/powertools-lambda-python](https://github.com/aws-powertools/powertools-lambda-python/pull/8624)** — keep catch-all exception handlers off 404s; adapt exception-handler returns
+- **[lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo/pull/28621)** — new trivia content
+
+Open for review: [OWASP/Nest #6093](https://github.com/OWASP/Nest/pull/6093) · [scikit-hep/awkward #4496](https://github.com/scikit-hep/awkward/pull/4496) · [treeverse/dvc #11124](https://github.com/treeverse/dvc/pull/11124) · [treeverse/dvc-data #679](https://github.com/treeverse/dvc-data/pull/679) · [reagento/dishka #776](https://github.com/reagento/dishka/pull/776) · [rai-opensource/spatialmath-python #278](https://github.com/rai-opensource/spatialmath-python/pull/278) · [smithyhq/sqladmin #1167](https://github.com/smithyhq/sqladmin/pull/1167)
+
 ## 🛠️ Tech stack
 
 <p align="center">
