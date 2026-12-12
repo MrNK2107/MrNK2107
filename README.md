@@ -63,7 +63,7 @@ Merged upstream:
 - **[aws-powertools/powertools-lambda-python](https://github.com/aws-powertools/powertools-lambda-python/pull/8624)** — keep catch-all exception handlers off 404s; adapt exception-handler returns
 - **[lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo/pull/28621)** — new trivia content
 
-Open for review: [OWASP/Nest #6093](https://github.com/OWASP/Nest/pull/6093) · [scikit-hep/awkward #4496](https://github.com/scikit-hep/awkward/pull/4496) · [treeverse/dvc #11124](https://github.com/treeverse/dvc/pull/11124) · [treeverse/dvc-data #679](https://github.com/treeverse/dvc-data/pull/679) · [reagento/dishka #776](https://github.com/reagento/dishka/pull/776) · [rai-opensource/spatialmath-python #278](https://github.com/rai-opensource/spatialmath-python/pull/278) · [smithyhq/sqladmin #1167](https://github.com/smithyhq/sqladmin/pull/1167)
+Recent pull requests: [sqlalchemy/alembic #1901](https://github.com/sqlalchemy/alembic/pull/1901) · [OWASP/Nest #6093](https://github.com/OWASP/Nest/pull/6093) · [scikit-hep/awkward #4496](https://github.com/scikit-hep/awkward/pull/4496) · [treeverse/dvc #11124](https://github.com/treeverse/dvc/pull/11124) · [treeverse/dvc-data #679](https://github.com/treeverse/dvc-data/pull/679) · [reagento/dishka #776](https://github.com/reagento/dishka/pull/776) · [rai-opensource/spatialmath-python #278](https://github.com/rai-opensource/spatialmath-python/pull/278) · [smithyhq/sqladmin #1167](https://github.com/smithyhq/sqladmin/pull/1167)
 
 ## 🛠️ Tech stack
 
